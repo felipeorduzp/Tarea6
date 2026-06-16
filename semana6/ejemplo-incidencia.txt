@@ -1,0 +1,5 @@
+{
+  "tipo": "Basura en vía pública",
+  "descripcion": "Se reporta que en la esquina de la calle principal se acumulan bolsas de basura desde hace tres días, generando malos olores y afectando la convivencia."
+}
+

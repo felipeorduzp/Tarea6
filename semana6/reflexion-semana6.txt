@@ -1,0 +1,18 @@
+Es importante que las plataformas tecnológicas reciban reportes o información 
+ciudadana de forma estructurada porque esto garantiza orden, claridad y 
+confianza en el proceso:
+
+Claridad y organización: cuando los datos siguen un formato definido
+ (por ejemplo, tipo de incidencia, descripción, ubicación), se evita la confusión 
+ y se facilita que las instituciones o comunidades comprendan rápidamente la situación.
+
+Seguridad y verificación: un esquema estructurado permite validar la información, 
+proteger datos sensibles y reducir el riesgo de suplantación o noticias falsas.
+
+Accesibilidad y participación: al usar formatos comunes (como JSON en una API), 
+los reportes pueden integrarse en diferentes plataformas y canales, lo que amplía 
+el alcance y asegura que más personas puedan enviar y consultar información.
+
+En conjunto, la estructuración convierte los reportes ciudadanos en un canal 
+confiable y colaborativo, fortaleciendo la participación comunitaria y promoviendo
+ una convivencia digital basada en transparencia y responsabilidad.

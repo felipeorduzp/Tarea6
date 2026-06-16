@@ -1,0 +1,11 @@
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+El servidor procesa los datos usando req.body y 
+responde con un objeto JSON confirmando la recepción:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
